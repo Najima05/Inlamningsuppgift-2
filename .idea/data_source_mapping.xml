@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/database/constraints.sql" value="52e8cef8-ad00-41b4-96c3-098b5ab646a2" />
     <file url="file://$PROJECT_DIR$/database/database.sql" value="52e8cef8-ad00-41b4-96c3-098b5ab646a2" />
+    <file url="file://$PROJECT_DIR$/database/species.sql" value="52e8cef8-ad00-41b4-96c3-098b5ab646a2" />
+    <file url="file://$PROJECT_DIR$/database/testconstraints.sql" value="52e8cef8-ad00-41b4-96c3-098b5ab646a2" />
+    <file url="file://$PROJECT_DIR$/database/transaction.sql" value="52e8cef8-ad00-41b4-96c3-098b5ab646a2" />
   </component>
 </project>
